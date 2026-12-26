@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><style>body{width:285px;margin:12px;font:14px/1.5 system-ui;color:#16353b}input,select,textarea,button{width:100%;box-sizing:border-box;padding:9px;margin:2px 0 6px;border:1px solid #afc6c3;border-radius:6px}button{background:#086a5c;color:white;cursor:pointer}small{display:block;color:#446364}</style>
+<h3>Alok Work Tracker Pro</h3>
+<p id="state"></p>
+<label>Browser<select id="browser"><option value="brave">Brave</option><option value="chrome">Chrome</option><option value="msedge">Edge</option><option value="vivaldi">Vivaldi</option><option value="opera">Opera</option></select></label>
+<label>Profile name<input id="profile" maxlength="32" placeholder="Regent Partnerships"></label>
+<label>Google accounts in order, starting at 0<input id="aliases" placeholder="Regent, Personal, Admissions"></label>
+<label>Desktop pairing code<input type="password" id="key" autocomplete="off"></label>
+<label>Excluded domains, one per line<textarea id="skip" rows="2" placeholder="example.com"></textarea></label>
+<small>Reports focused domains and detected Meet titles to this computer only. Pause from the desktop app. Clear the code to disconnect.</small>
+<button id="save">Save settings</button><script src="popup.js"></script>
